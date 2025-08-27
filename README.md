@@ -13,10 +13,7 @@ Nebula Ledger helps you track income and expenses with a clean, modern UI powere
 - ⚡ **Quick Add** panel in the sidebar for fast entries  
 - 🎨 **Dark aesthetic UI** with glassy cards and teal/green highlights  
 
-## 🖼️ Screenshots
-*(Add screenshots after running locally: e.g. transaction table, charts, budget alerts)*  
-
-## 🚀 Run locally
+ ## 🚀 Run locally
 ```bash
 git clone https://github.com/yourusername/nebula-ledger.git
 cd nebula-ledger
